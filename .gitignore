@@ -1,0 +1,5 @@
+*.o
+a.out
+*.bmp
+output.txt
+stego.bmp
